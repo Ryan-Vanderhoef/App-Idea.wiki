@@ -13,7 +13,7 @@
   ## External Services
      App-Idea will use a Parse database to store all the app's users, the users' read books, the users' to read books, and the users' friendships.
 
-  ## Screens
+## Screens
      Login - Login to the app using either email or Facebook
      Timeline/Home - List of all books recently added to lists of user/friends
      Have Read - List of all books read by the user, accessed through the menu
