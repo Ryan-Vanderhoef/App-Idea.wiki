@@ -10,7 +10,7 @@
 
 # Technical
 
-  ## External Services
+## External Services
      App-Idea will use a Parse database to store all the app's users, the users' read books, the users' to read books, and the users' friendships.
 
 ## Screens
@@ -29,40 +29,40 @@
        Book Club Results - Shows results from Book Club search, accessed through the Book Club page
      Settings - the user's current settings, accessed through the menu
 
-  ## View/View Controllers
+## View/View Controllers
      Table - used for main timeline, have read timeline, to read timeline, friend list, and friend's timeline
      Scroll - used for selected book, scrolling through information and notes
 
-  ## Data Models
+## Data Models
      User - Name and password
      Book Post - Title, author, ISBN, star rating, have read/to read, notes, picture, date added
      Follow/friendship - To User from User
      Flag book - To book, from User, explanation
 
 # MVP Milestones
-  ## Week 3
+## Week 3
      Finish sketch mockups - 1 day
      Setup parse database and swift project- 1 day
 
-  ## Week 4
+## Week 4
      Auto layout timeline, Have Read, and To Read pages - 2 days
      Setup Hamburger icon and menu page - 2 days
      Setup timeline, Have Read, and To Read updates through parse - 2 days
 
-  ## Week 5
+## Week 5
      Auto layout new Have Read Book, New Have Read, To Read Book, and New To Read - 2 days
      Setup Have Read Book, New Have Book, To Read Book, and New To Read updates through parse - 2 days
      Test and edit app so far
 
-  ## Week 6
+## Week 6
      Create Friends pages and parse network connections - 2 days
      Start Book Club auto layout and implementation - 2 days
      Test and edit app so far
 
-  ## Week 7
+## Week 7
      Setup user login and settings pages - 2 days
      Test and edit app so far
 
-  ## Week 8
+## Week 8
      Test and edit app so far
      Finalize app 
