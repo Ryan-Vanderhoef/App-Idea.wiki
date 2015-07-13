@@ -20,10 +20,10 @@
        Can view all books (have read and to read), or can switch to only have read or to read books
        Add books by pressing the plus sign, manually input title, author etc for now, but hopefully in the future you could just scan the barcode or input the ISBN and the rest of the info would be automatically added
     Movies/Games - Just like the books screens, but for movies/games
-     Friends - List of all of a user's current friends, accessed through the menu
-       Add Friends - Search for friends and add them to your Friend list, accessed by selecting the "add friends" button on the Friends screen
+     Friends - List of all of a user's current friends, accessed through the tab bar
+       Add Friends - Search for friends and add them to your Friend list, accessed by selecting the plus on the Friends screen
        Friend's Timeline - List of all recent items added to lists from a particular friend, accessed by selecting a friend on the Friends page
-     Settings - the user's current settings, accessed through the menu
+     Settings - the user's current settings, accessed through the gear at the top of each page
 
 ## View/View Controllers
      Table - used for main book/movie/game screens,  friend list, and friend's timeline
