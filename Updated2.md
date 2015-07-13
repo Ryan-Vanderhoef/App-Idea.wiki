@@ -26,6 +26,7 @@
      Settings - the user's current settings, accessed through the gear at the top of each page
 
 ## View/View Controllers
+     Tab Bar - main navigation tool for the app, switch between books, movies, games, and friends
      Table - used for main book/movie/game screens,  friend list, and friend's timeline
      Scroll - used for selected item, scrolling through information and notes
 
