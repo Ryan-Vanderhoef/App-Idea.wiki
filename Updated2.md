@@ -42,7 +42,7 @@
 
 # MVP Milestones
 
-## Week 3
+## Week 4
      Setup parse database and swift project - 1 day
      Auto layout timeline, Have Read, and To Read pages - 2 days
      Setup Hamburger icon and menu page - 2 days
