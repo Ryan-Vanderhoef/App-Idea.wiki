@@ -45,7 +45,6 @@
 ## Week 4
      Setup parse database and swift project - 1 day
      Auto layout timeline, Have Read, and To Read pages - 2 days
-     Setup Hamburger icon and menu page - 2 days
      Setup timeline, Have Read, and To Read updates through parse - 2 days
 
 ## Week 5
